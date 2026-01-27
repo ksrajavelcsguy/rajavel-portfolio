@@ -135,6 +135,16 @@ export default function Home() {
             >
               📋 Copy bio
             </button>
+
+            {/* NEW: Resume button (expects /public/rajavel-ks-resume.pdf) */}
+            <a
+              href="/rajavel-ks-resume.pdf"
+              target="_blank"
+              rel="noreferrer"
+              className="rounded-xl border border-slate-800 bg-slate-950 px-4 py-2 text-sm hover:-translate-y-0.5 transition inline-flex items-center gap-2"
+            >
+              ⬇️ Resume
+            </a>
           </div>
         </section>
 
