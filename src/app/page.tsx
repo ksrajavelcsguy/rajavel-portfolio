@@ -8,6 +8,7 @@ export default function Home() {
   const [voices, setVoices] = useState<VoiceInfo[]>([]);
   const [voiceIdx, setVoiceIdx] = useState<number>(0);
   const [rate, setRate] = useState<number>(1.0);
+  const [copied, setCopied] = useState<boolean>(false);
 
   const intro = useMemo(
     () =>
@@ -61,8 +62,13 @@ export default function Home() {
   const stop = () => window.speechSynthesis.cancel();
 
   const copy = async (text: string) => {
-    await navigator.clipboard.writeText(text);
-    alert("Copied!");
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1200);
+    } catch {
+      setCopied(false);
+    }
   };
 
   return (
@@ -129,18 +135,18 @@ export default function Home() {
             >
               ⏹ Stop
             </button>
+
             <button
               className="rounded-xl border border-slate-800 bg-slate-950 px-4 py-2 text-sm hover:-translate-y-0.5 transition"
               onClick={() => copy(intro)}
             >
-              📋 Copy bio
+              {copied ? "✅ Copied" : "📋 Copy bio"}
             </button>
 
-            {/* NEW: Resume button (expects /public/rajavel-ks-resume.pdf) */}
             <a
               href="/rajavel-ks-resume.pdf"
-              target="_blank"
-              rel="noreferrer"
+              download="Rajavel_KS_Resume.pdf"
+              aria-label="Download Rajavel KS resume (PDF)"
               className="rounded-xl border border-slate-800 bg-slate-950 px-4 py-2 text-sm hover:-translate-y-0.5 transition inline-flex items-center gap-2"
             >
               ⬇️ Resume
@@ -151,7 +157,9 @@ export default function Home() {
         <section className="mt-6 grid gap-4 md:grid-cols-2">
           <Card title="What I’m good at">
             <ul className="list-disc pl-5">
-              <li>End-to-end ML systems: data → training → deployment → monitoring</li>
+              <li>
+                End-to-end ML systems: data → training → deployment → monitoring
+              </li>
               <li>RAG with evaluation + guardrails for reliability</li>
               <li>Lakehouse / Databricks patterns, governance, KPI ownership</li>
               <li>FastAPI services with auth + observability</li>
@@ -170,8 +178,9 @@ export default function Home() {
 
           <Card title="Experience snapshot">
             <p className="text-slate-300 leading-relaxed">
-              Senior Data Scientist since April 2025: building scalable analytics tooling, KPI governance, and AI
-              enablement patterns for enterprise teams.
+              Senior Data Scientist since April 2025: building scalable analytics
+              tooling, KPI governance, and AI enablement patterns for enterprise
+              teams.
             </p>
             <button
               className="mt-4 rounded-xl border border-slate-800 bg-slate-950 px-4 py-2 text-sm hover:-translate-y-0.5 transition"
@@ -187,7 +196,9 @@ export default function Home() {
 
           <Card title="Projects (add your top 2–3)">
             <ul className="list-disc pl-5">
-              <li>Flagship RAG: hardened against hallucinations with eval + monitoring</li>
+              <li>
+                Flagship RAG: hardened against hallucinations with eval + monitoring
+              </li>
               <li>ML deployment: registry, CI/CD, rollback and incident playbooks</li>
               <li>Analytics platform: curated datasets + dashboards as SSOT</li>
             </ul>
