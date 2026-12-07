@@ -9,8 +9,8 @@ export default function Perimeter({ animated = false }) {
       </desc>
       <defs>
         <linearGradient id='pd-grad' x1='0' y1='0' x2='1' y2='1'>
-          <stop offset='0' stopColor='#2997ff' />
-          <stop offset='1' stopColor='#bf5af2' />
+          <stop offset='0' stopColor='#5eead4' />
+          <stop offset='1' stopColor='#fbbf24' />
         </linearGradient>
         <filter id='pd-glow' x='-200%' y='-200%' width='500%' height='500%'>
           <feGaussianBlur stdDeviation='5' result='blur' />

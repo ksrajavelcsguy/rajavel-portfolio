@@ -13,11 +13,11 @@ export default function Image() {
           height: '100%',
           display: 'flex',
           flexDirection: 'column',
-          alignItems: 'center',
+          alignItems: 'flex-start',
           justifyContent: 'center',
-          backgroundColor: '#000000',
-          backgroundImage: 'linear-gradient(180deg, #000000 0%, #000000 50%, #0b2a55 100%)',
-          color: '#f5f5f7',
+          padding: '0 110px',
+          backgroundColor: '#fbf9f6',
+          color: '#1f2328',
           position: 'relative',
         }}
       >
@@ -26,17 +26,20 @@ export default function Image() {
             position: 'absolute',
             left: 56,
             top: 56,
-            right: 56,
             bottom: 56,
+            width: 10,
             display: 'flex',
-            border: '2px solid rgba(41,151,255,0.45)',
-            borderRadius: 36,
+            backgroundColor: '#0f766e',
+            borderRadius: 5,
           }}
         />
-        <div style={{ display: 'flex', fontSize: 34, color: '#a1a1a6' }}>Hi, I&apos;m</div>
-        <div style={{ display: 'flex', fontSize: 76, fontWeight: 700, marginTop: 12 }}>Rajavel KS</div>
-        <div style={{ display: 'flex', fontSize: 32, color: '#a1a1a6', marginTop: 24 }}>
+        <div style={{ display: 'flex', fontSize: 34, color: '#5f6368' }}>Hello, I&apos;m</div>
+        <div style={{ display: 'flex', fontSize: 92, fontWeight: 700, marginTop: 8 }}>Rajavel KS</div>
+        <div style={{ display: 'flex', fontSize: 36, color: '#0f766e', marginTop: 20 }}>
           Technical Lead, AI Platforms on Google Cloud
+        </div>
+        <div style={{ display: 'flex', fontSize: 28, color: '#5f6368', marginTop: 18 }}>
+          Safe, affordable, trustworthy AI in production
         </div>
       </div>
     ),

@@ -6,9 +6,9 @@ export default function Nav() {
           Rajavel KS
         </a>
         <nav aria-label='Sections'>
-          <a href='/#about'>About</a>
+          <a href='/#bring'>What I bring</a>
           <a href='/#work'>Work</a>
-          <a href='/#experience'>Experience</a>
+          <a href='/#journey'>Journey</a>
           <a href='/#contact'>Contact</a>
         </nav>
       </div>
