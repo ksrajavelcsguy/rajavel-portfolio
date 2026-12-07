@@ -7,13 +7,13 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'sw
 
 export const metadata = {
   metadataBase: new URL('https://ksrajavel.com'),
-  title: 'Rajavel KS | AI that stays inside the lines',
+  title: 'Rajavel KS | Technical Lead, AI Platforms',
   description:
-    'Rajavel KS, Technical Lead for AI platforms on Google Cloud. Sovereign, governed and cost-aware AI platforms for enterprise and telecom.',
+    'Rajavel KS is a Technical Lead for AI platforms on Google Cloud at Tech Mahindra, Bengaluru, working on secure, governed and cost-aware AI in production.',
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'Rajavel KS | AI that stays inside the lines',
-    description: 'Sovereign, governed and cost-aware AI platforms on Google Cloud.',
+    title: 'Rajavel KS | Technical Lead, AI Platforms',
+    description: 'Secure, governed and cost-aware AI platforms on Google Cloud.',
     url: 'https://ksrajavel.com',
     siteName: 'Rajavel KS',
     locale: 'en_IN',

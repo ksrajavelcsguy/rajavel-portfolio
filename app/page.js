@@ -1,4 +1,3 @@
-import Story from '../components/Story';
 import { WORK } from '../lib/content';
 import {
   IconShield,
@@ -17,17 +16,43 @@ import {
 const EMAIL = 'ksrajavel.cs.guy@gmail.com';
 const LINKEDIN = 'https://www.linkedin.com/in/rajavelk-0335b31b3';
 
-const TILES = [
-  { key: 'sovereign', tone: 'dark', title: 'Sovereign AI', tagline: 'In-region by design.' },
-  { key: 'governance', tone: 'light', title: 'AI governance', tagline: 'Every call accounted for.' },
-  { key: 'finops', tone: 'light', title: 'AI FinOps', tagline: 'Spend with a ceiling.' },
-  { key: 'llmops', tone: 'dark', title: 'LLMOps and agents', tagline: 'From sandbox to production.' },
+const FACTS = [
+  { num: '40+', label: 'platform stories owned across governance, FinOps, CI/CD and serving' },
+  { num: '15', label: 'agentic use-case archetypes I helped build' },
+  { num: '1', label: 'UK region. Everything stays inside it.' },
 ];
 
-const STATS = [
-  { num: '40+', label: 'platform stories owned across governance, FinOps, LLM serving and CI/CD' },
-  { num: '15', label: 'agentic archetypes built and orchestrated' },
-  { num: '1', label: 'UK region. Everything stays inside it.' },
+const CAPABILITIES = [
+  {
+    name: 'Cloud foundations',
+    list: 'Google Cloud IAM, Shared VPC, VPC Service Controls, Assured Workloads, Cloud DNS',
+    Icon: IconCloud,
+  },
+  {
+    name: 'Infrastructure as code and delivery',
+    list: 'Terraform, GitLab CI/CD, Artifact Registry, Binary Authorization, image hardening',
+    Icon: IconLayers,
+  },
+  {
+    name: 'AI governance and FinOps',
+    list: 'Audit schemas, policy gates, model provenance, token quotas, per-user cost dashboards',
+    Icon: IconShield,
+  },
+  {
+    name: 'AI serving and gateways',
+    list: 'Vertex AI, Gemini, Agent Engine, ADK, self-hosted Gemma on GKE, LLM gateways, MCP',
+    Icon: IconSpark,
+  },
+  {
+    name: 'Observability and evaluation',
+    list: 'OpenTelemetry, Cloud Trace, DeepEval golden datasets, LLM load testing',
+    Icon: IconChart,
+  },
+  {
+    name: 'Languages and data',
+    list: 'Python, FastAPI, BigQuery, Dataform, Cloud SQL',
+    Icon: IconCode,
+  },
 ];
 
 const CREDS = [
@@ -43,7 +68,7 @@ const EXPERIENCE = [
     role: 'Technical Lead',
     org: 'Tech Mahindra',
     dates: 'Feb 2026 to present',
-    line: 'Sovereign agentic-AI platform for a UK Tier-1 telecom operator.',
+    line: 'Sovereign agentic-AI platform work for a UK Tier-1 telecom operator, alongside the client\'s senior platform team.',
     Icon: IconShield,
   },
   {
@@ -84,76 +109,72 @@ const EDUCATION = [
   { name: 'BTech, Mechanical Engineering', org: 'Kalasalingam University', dates: '2009 to 2013', Icon: IconGear },
 ];
 
-const TOOLS = [
-  {
-    name: 'Google Cloud',
-    list: 'Vertex AI, Agent Engine, GKE, Cloud Run, Spanner, BigQuery, VPC Service Controls',
-    Icon: IconCloud,
-  },
-  { name: 'Delivery and observability', list: 'Terraform, GitLab CI/CD, OpenTelemetry', Icon: IconLayers },
-  { name: 'Languages and frameworks', list: 'Python, FastAPI', Icon: IconCode },
-  { name: 'AI engineering', list: 'ADK, MCP, RAG and GraphRAG, LLM evaluation', Icon: IconSpark },
-];
-
 export default function Home() {
   return (
     <main id='main' className='home'>
-      <section className='hero snap' aria-labelledby='hero-title'>
+      <section className='hero' aria-labelledby='hero-title'>
         <div className='hero-copy'>
-          <p className='hero-name'>Rajavel KS</p>
-          <h1 id='hero-title'>AI that stays inside the lines.</h1>
-          <p className='hero-sub'>Sovereign, governed and cost-aware AI platforms on Google Cloud.</p>
-          <p className='hero-meta'>Technical Lead at Tech Mahindra, Bengaluru.</p>
+          <p className='hero-hi'>Hi, I&apos;m</p>
+          <h1 id='hero-title'>Rajavel KS</h1>
+          <p className='hero-role'>Technical Lead, AI Platforms on Google Cloud</p>
+          <p className='hero-sub'>
+            I help teams run AI safely in production, with the security, audit trails and cost controls that make it
+            trustworthy.
+          </p>
+          <p className='hero-meta'>Tech Mahindra · Bengaluru, India</p>
           <div className='ctas'>
-            <a className='pill pill-blue' href={'mailto:' + EMAIL}>
-              Get in touch
+            <a className='pill pill-blue' href='#work'>
+              See my work
             </a>
-            <a className='pill pill-ghost' href='#how'>
-              See how it works
+            <a className='pill pill-ghost' href={'mailto:' + EMAIL}>
+              Email me
             </a>
           </div>
         </div>
-        <img className='hero-art' src='/img/hero-art.svg' alt='' width='1200' height='520' />
       </section>
 
-      <Story />
-
-      <section id='focus' className='tiles' aria-label='What I work on'>
-        {TILES.map((t) => (
-          <article key={t.key} className={'tile snap tile-' + t.tone + ' t-' + t.key}>
-            <h2>{t.title}</h2>
-            <p className='tile-tagline'>{t.tagline}</p>
-          </article>
-        ))}
-      </section>
-
-      <section className='stats-band snap' aria-labelledby='stats-title'>
-        <h2 id='stats-title'>The work, in numbers.</h2>
-        <div className='stats'>
-          {STATS.map((s) => (
-            <div key={s.num} className='stat'>
-              <p className='stat-num'>{s.num}</p>
-              <p className='stat-label'>{s.label}</p>
+      <section id='about' className='sec sec-white' aria-labelledby='about-title'>
+        <h2 id='about-title' className='sec-title'>
+          About me.
+        </h2>
+        <div className='about-text'>
+          <p>
+            I&apos;m a Technical Lead at Tech Mahindra. Since February 2026 I&apos;ve worked alongside a UK telecom
+            operator&apos;s senior platform team on a sovereign agentic-AI platform on Google Cloud, where every
+            request, model call and log has to stay inside one UK region.
+          </p>
+          <p>
+            My path has been unusual: mechanical engineering, an MBA, then analytics, data science and now AI platform
+            engineering, with a computer science master&apos;s along the way. I care most about the parts that make AI
+            trustworthy in production: identity and access, audit trails, cost limits and honest evaluation.
+          </p>
+        </div>
+        <div className='facts'>
+          {FACTS.map((f) => (
+            <div key={f.num} className='fact'>
+              <p className='fact-num'>{f.num}</p>
+              <p className='fact-label'>{f.label}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <section className='creds' aria-labelledby='creds-title'>
-        <h2 id='creds-title' className='creds-title'>
-          Credentials and research
+      <section className='sec tools-sec' aria-labelledby='cap-title'>
+        <h2 id='cap-title' className='sec-title'>
+          What I work with.
         </h2>
-        <ul>
-          {CREDS.map((c) => (
-            <li key={c.text}>
-              <c.Icon className='cred-icon' />
-              <span>{c.text}</span>
-            </li>
+        <div className='icard-grid'>
+          {CAPABILITIES.map((c) => (
+            <article key={c.name} className='icard'>
+              <h3>{c.name}</h3>
+              <p>{c.list}</p>
+              <c.Icon className='wm' />
+            </article>
           ))}
-        </ul>
+        </div>
       </section>
 
-      <section id='work' className='sec sec-white snap' aria-labelledby='work-title'>
+      <section id='work' className='sec sec-white' aria-labelledby='work-title'>
         <h2 id='work-title' className='sec-title'>
           Selected work.
         </h2>
@@ -171,7 +192,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id='experience' className='sec sec-gray snap' aria-labelledby='exp-title'>
+      <section id='experience' className='sec sec-gray' aria-labelledby='exp-title'>
         <h2 id='exp-title' className='sec-title'>
           Experience.
         </h2>
@@ -193,7 +214,7 @@ export default function Home() {
         </ol>
       </section>
 
-      <section className='sec sec-white snap' aria-labelledby='edu-title'>
+      <section className='sec sec-white' aria-labelledby='edu-title'>
         <h2 id='edu-title' className='sec-title'>
           Education.
         </h2>
@@ -209,24 +230,23 @@ export default function Home() {
         </div>
       </section>
 
-      <section className='sec tools-sec snap' aria-labelledby='tools-title'>
-        <h2 id='tools-title' className='sec-title'>
-          Tools.
+      <section className='creds' aria-labelledby='creds-title'>
+        <h2 id='creds-title' className='creds-title'>
+          Credentials and research
         </h2>
-        <div className='icard-grid'>
-          {TOOLS.map((t) => (
-            <article key={t.name} className='icard'>
-              <h3>{t.name}</h3>
-              <p>{t.list}</p>
-              <t.Icon className='wm' />
-            </article>
+        <ul>
+          {CREDS.map((c) => (
+            <li key={c.text}>
+              <c.Icon className='cred-icon' />
+              <span>{c.text}</span>
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
 
-      <section id='contact' className='contact snap' aria-labelledby='contact-title'>
+      <section id='contact' className='contact' aria-labelledby='contact-title'>
         <h2 id='contact-title'>Let&apos;s talk.</h2>
-        <p className='contact-sub'>Happy to talk about sovereign AI, AI governance and AI FinOps.</p>
+        <p className='contact-sub'>Happy to connect about AI platforms, MLOps and AI governance.</p>
         <div className='ctas'>
           <a className='pill pill-blue' href={'mailto:' + EMAIL}>
             Email me

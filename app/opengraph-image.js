@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const alt = 'Rajavel KS: AI that stays inside the lines';
+export const alt = 'Rajavel KS, Technical Lead, AI Platforms on Google Cloud';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -33,10 +33,10 @@ export default function Image() {
             borderRadius: 36,
           }}
         />
-        <div style={{ display: 'flex', fontSize: 34, color: '#a1a1a6' }}>Rajavel KS</div>
-        <div style={{ display: 'flex', fontSize: 64, fontWeight: 700, marginTop: 18 }}>AI that stays inside the lines.</div>
-        <div style={{ display: 'flex', fontSize: 30, color: '#a1a1a6', marginTop: 26 }}>
-          Sovereign, governed and cost-aware AI platforms on Google Cloud
+        <div style={{ display: 'flex', fontSize: 34, color: '#a1a1a6' }}>Hi, I&apos;m</div>
+        <div style={{ display: 'flex', fontSize: 76, fontWeight: 700, marginTop: 12 }}>Rajavel KS</div>
+        <div style={{ display: 'flex', fontSize: 32, color: '#a1a1a6', marginTop: 24 }}>
+          Technical Lead, AI Platforms on Google Cloud
         </div>
       </div>
     ),
