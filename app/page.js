@@ -20,9 +20,9 @@ const TOOLKIT = [
 ];
 
 const NUMBERS = [
-  { n: '40+', l: 'platform stories owned' },
-  { n: '15', l: 'agentic archetypes I helped build' },
-  { n: '1', l: 'UK region, everything inside it' },
+  { n: '2019', l: 'working in data and AI since' },
+  { n: '3', l: 'postgraduate qualifications' },
+  { n: '1', l: 'sovereign region, everything inside it' },
 ];
 
 const PITCHES = [
@@ -31,8 +31,8 @@ const PITCHES = [
     title: 'AI that passes security review.',
     body: 'I build the controls security teams ask for before they say yes: identity at the edge, one audit point for every model call, and policy gates before anything ships.',
     proof: [
-      'Defined the audit schema, event taxonomy and correlation-ID strategy on my current programme.',
-      'Work inside VPC Service Controls and Assured Workloads, where data never leaves one UK region.',
+      'Defined the audit schema, event taxonomy and correlation-ID strategy for a sovereign AI platform.',
+      'Build inside a service perimeter and a sovereign-region boundary, where data never leaves the region.',
     ],
   },
   {
@@ -40,8 +40,8 @@ const PITCHES = [
     title: 'AI with a budget, not a surprise bill.',
     body: 'Model costs grow quietly. I make them visible and capped, with token quotas, per-user dashboards and cost guardrails written as code and checked in CI.',
     proof: [
-      'Owned the AI FinOps work on my current programme, covering Gemini and Claude usage.',
-      'Organisation-level quota planning and API Gateway rate limits.',
+      'Own the AI FinOps workstream on my current platform, covering commercial LLM usage.',
+      'Organisation-level quota planning and API rate limits.',
     ],
   },
   {
@@ -50,7 +50,7 @@ const PITCHES = [
     body: 'I started on a sales floor, did an MBA, then moved through analytics and data science into platforms. I can explain a security perimeter to a finance head and a marketing model to an engineer.',
     proof: [
       'Ranked fourth in mutual fund sales in the Chennai region at ICICI Securities.',
-      'Co-led marketing mix modelling for a major US cruise line, and taught Python and ML to new hires at Mu Sigma.',
+      'Co-led marketing mix modelling for a global travel company, and taught Python and ML to new hires at Mu Sigma.',
     ],
   },
 ];
@@ -59,18 +59,11 @@ const TOOLBOX = [
   { name: 'Cloud foundations', list: 'IAM, Shared VPC, VPC Service Controls, Assured Workloads, Cloud DNS' },
   { name: 'Delivery', list: 'Terraform, GitLab CI/CD, Artifact Registry, Binary Authorization, image hardening' },
   { name: 'Governance and FinOps', list: 'Audit schemas, policy gates, model provenance, token quotas, cost dashboards' },
-  { name: 'AI serving', list: 'Vertex AI, Gemini, Agent Engine, ADK, Gemma on GKE, LLM gateways, MCP' },
+  { name: 'AI serving', list: 'Vertex AI, Gemini, Agent Engine, ADK, self-hosted open models on GKE, LLM gateways, MCP' },
   { name: 'Observability and evaluation', list: 'OpenTelemetry, Cloud Trace, DeepEval, LLM load testing' },
   { name: 'Languages and data', list: 'Python, FastAPI, SQL, BigQuery, Dataform, Cloud SQL, Databricks, PySpark' },
   { name: 'Data science', list: 'Nowcasting, marketing mix modelling, Causal Impact, calibration, NLP with transformers' },
   { name: 'Analytics and BI', list: 'Looker and LookML, Tableau with row-level security, Streamlit, KPI governance' },
-];
-
-const ALSO = [
-  'Computer Science and Programming Using Python (MITx)',
-  'The Analytics Edge (MITx)',
-  'MLOps and production ML courses (DataCamp)',
-  'AI White Belt (Tech Mahindra amplifAI Academy)',
 ];
 
 export default function Home() {
@@ -100,13 +93,13 @@ export default function Home() {
             <div className='glance-row'>
               <p className='g-label'>Right now</p>
               <p className='g-text'>
-                Working alongside a UK Tier-1 telecom operator&apos;s senior platform team on a sovereign agentic-AI
-                platform, where every request, model call and log stays inside one UK region.
+                I own the governance, FinOps and delivery workstreams of a sovereign agentic-AI platform for a large
+                regulated enterprise, where every request, model call and log stays inside one region.
               </p>
             </div>
             <div className='glance-row g-nums'>
               {NUMBERS.map((x) => (
-                <div key={x.n} className='g-num'>
+                <div key={x.l} className='g-num'>
                   <span className='n'>{x.n}</span>
                   <span className='l'>{x.l}</span>
                 </div>
@@ -192,11 +185,8 @@ export default function Home() {
         <h2 id='journey-title' className='sec-title'>
           Where I stand
         </h2>
-        <p className='sec-lead'>Work and study side by side, from 2009 to today, and what comes next.</p>
+        <p className='sec-lead'>Work above the line, study below, from 2009 to today, and what comes next.</p>
         <Timeline />
-        <p className='also'>
-          <strong>Also completed:</strong> {ALSO.join(' · ')}
-        </p>
       </section>
 
       <section id='contact' className='contact' aria-labelledby='contact-title'>

@@ -3,8 +3,8 @@ export default function Perimeter({ animated = false }) {
     <svg className='perimeter-svg' viewBox='0 0 600 380' role='img' aria-labelledby='pd-title pd-desc'>
       <title id='pd-title'>Request path on a sovereign AI platform</title>
       <desc id='pd-desc'>
-        A user request crosses the region boundary through Identity-Aware Proxy, passes the LLM gateway on GKE and the
-        MCP server audit point, and reaches model serving. Cost guardrails apply at the gateway, and every call is
+        A user request crosses the region boundary through an identity-aware proxy, passes the LLM gateway and a single
+        audit point, and reaches in-region model serving. Cost guardrails apply at the gateway, and every call is
         written to the audit log.
       </desc>
       <defs>
@@ -56,13 +56,13 @@ export default function Perimeter({ animated = false }) {
         LLM gateway
       </text>
       <text x='225' y='212' textAnchor='middle' className='pd-sub'>
-        on GKE
+        on Kubernetes
       </text>
 
       <line x1='355' y1='222' x2='355' y2='270' className='pd-side' markerEnd='url(#pd-arrow)' />
       <rect x='307' y='178' width='96' height='44' rx='10' className='pd-node pd-node-key' />
       <text x='355' y='197' textAnchor='middle' className='pd-label'>
-        MCP server
+        Tool server
       </text>
       <text x='355' y='212' textAnchor='middle' className='pd-sub'>
         audit point
@@ -77,7 +77,7 @@ export default function Perimeter({ animated = false }) {
         Model serving
       </text>
       <text x='485' y='212' textAnchor='middle' className='pd-sub'>
-        Vertex AI, Gemma
+        in-region models
       </text>
 
       {animated && (

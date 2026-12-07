@@ -1,7 +1,7 @@
 {
   "name": "rajavel-portfolio",
   "private": true,
-  "version": "7.1.0",
+  "version": "7.2.0",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

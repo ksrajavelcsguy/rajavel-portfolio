@@ -592,6 +592,11 @@ img {
   background: var(--paper);
 }
 
+.dot-mini {
+  border: 2px dashed var(--study);
+  background: var(--paper);
+}
+
 .dot-key {
   background: var(--ink);
   box-shadow: 0 0 0 4px rgba(31, 35, 40, 0.12);
@@ -647,7 +652,7 @@ img {
 .tl-grid {
   --col: 236px;
   display: grid;
-  grid-template-columns: repeat(14, var(--col));
+  grid-template-columns: repeat(12, var(--col));
   grid-template-rows: auto 64px auto;
   column-gap: 14px;
   width: max-content;
@@ -728,8 +733,18 @@ img {
   border-top: 3px solid var(--study);
 }
 
+.tl-mini {
+  grid-row: 3;
+  align-self: start;
+  background: var(--paper);
+  border: 1.5px dashed #dcc3a4;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
 .tl-work::after,
-.tl-study::before {
+.tl-study::before,
+.tl-mini::before {
   content: '';
   position: absolute;
   left: 50%;
@@ -747,6 +762,11 @@ img {
 .tl-study::before {
   top: -27px;
   background: var(--study);
+}
+
+.tl-mini::before {
+  top: -26px;
+  background: repeating-linear-gradient(180deg, var(--study) 0 4px, transparent 4px 8px);
 }
 
 .tl-key {
@@ -776,7 +796,8 @@ img {
   color: var(--work);
 }
 
-.tl-study .tl-tag {
+.tl-study .tl-tag,
+.tl-mini .tl-tag {
   color: var(--study);
 }
 
@@ -812,6 +833,12 @@ img {
   color: var(--body);
 }
 
+.tl-mini .tl-line {
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
 .tl-next {
   grid-row: 1 / span 3;
   align-self: center;
@@ -841,19 +868,6 @@ img {
   text-align: center;
   font-size: 13px;
   color: var(--muted);
-}
-
-.also {
-  max-width: 900px;
-  margin: 22px auto 0;
-  text-align: center;
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--muted);
-}
-
-.also strong {
-  color: var(--ink);
 }
 
 /* Contact */
