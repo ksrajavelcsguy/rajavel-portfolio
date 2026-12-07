@@ -60,7 +60,7 @@ const TOOLBOX = [
   { name: 'Delivery', list: 'Terraform, GitLab CI/CD, Artifact Registry, Binary Authorization, image hardening' },
   { name: 'Governance and FinOps', list: 'Audit schemas, policy gates, model provenance, token quotas, cost dashboards' },
   { name: 'AI serving', list: 'Vertex AI, Gemini, Agent Engine, ADK, self-hosted open models on GKE, LLM gateways, MCP' },
-  { name: 'Observability and evaluation', list: 'OpenTelemetry, Cloud Trace, DeepEval, LLM load testing' },
+  { name: 'Observability and evaluation', list: 'OpenTelemetry, Cloud Trace, DeepEval, RAGAS, LLM load testing' },
   { name: 'Languages and data', list: 'Python, FastAPI, SQL, BigQuery, Dataform, Cloud SQL, Databricks, PySpark' },
   { name: 'Data science', list: 'Nowcasting, marketing mix modelling, Causal Impact, calibration, NLP with transformers' },
   { name: 'Analytics and BI', list: 'Looker and LookML, Tableau with row-level security, Streamlit, KPI governance' },

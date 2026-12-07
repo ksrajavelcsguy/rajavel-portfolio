@@ -25,6 +25,7 @@ export default async function WorkPage({ params }) {
   if (i === -1) notFound();
   const w = WORK[i];
   const next = WORK[(i + 1) % WORK.length];
+  const r = w.results;
 
   return (
     <main id='main' className='case'>
@@ -59,6 +60,43 @@ export default async function WorkPage({ params }) {
             </div>
           </section>
         )}
+        {r && (
+          <section>
+            <h2>The results</h2>
+            <div className='results-wrap'>
+              <table className='results'>
+                <caption>{r.caption}</caption>
+                <thead>
+                  <tr>
+                    {r.headers.map((h) => (
+                      <th key={h} scope='col'>
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {r.rows.map((row, ri) => (
+                    <tr key={row[0]}>
+                      {row.map((cell, ci) =>
+                        ci === 0 ? (
+                          <th key={ci} scope='row'>
+                            {cell}
+                          </th>
+                        ) : (
+                          <td key={ci} className={r.best.includes(ri + '-' + ci) ? 'best' : ''}>
+                            {cell}
+                          </td>
+                        )
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className='results-note'>Highlighted values are the best in each column. Higher is better, except latency.</p>
+          </section>
+        )}
         <section>
           <h2>{w.outcomeTitle}</h2>
           <ul>
@@ -67,6 +105,11 @@ export default async function WorkPage({ params }) {
             ))}
           </ul>
         </section>
+        {w.caveats ? (
+          <p className='case-caveat'>
+            <strong>Limits:</strong> {w.caveats}
+          </p>
+        ) : null}
         <p className='case-note'>{w.note}</p>
         <p className='case-next'>
           Next: <a href={'/work/' + next.slug}>{next.title} ›</a>

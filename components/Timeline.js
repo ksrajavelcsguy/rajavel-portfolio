@@ -93,7 +93,7 @@ const ITEMS = [
     title: 'Executive PG, Software Development',
     org: 'IIIT Bangalore',
     dates: 'Mar 2024 to Apr 2025 · CGPA 3.77 / 4.00',
-    line: 'Full-stack development, alongside full-time work. Also MIT IDSS Data Science and ML (2025).',
+    line: 'Full-stack development, alongside full-time work. A grades in Data Structures and Algorithms, Software Architecture and the Capstone. Also MIT IDSS Data Science and ML (2025).',
   },
   {
     col: 10,
@@ -110,8 +110,8 @@ const ITEMS = [
     key: true,
     title: 'MSc, Computer Science',
     org: 'Liverpool John Moores University',
-    dates: '2025 to 2026',
-    line: 'Thesis comparing RAG, ReAct and Planner-Executor agents. Paper in preparation.',
+    dates: '2025 to 2026 · Awarded Aug 2026',
+    line: 'Thesis on agentic RAG for document-grounded support: Planner-Executor gave the most faithful answers once the model and retrieval were strong enough.',
   },
   {
     col: 11,
